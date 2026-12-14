@@ -17,6 +17,8 @@ Interactive site for human gut scRNA-seq, snATAC-seq, and spatial transcriptomic
 
 Gene allowlists: `gene_lists.py` loads `gene_data/*.json`. Operator scripts: `utils/`. Phone alerts: `utils/notify.py` via [ntfy.sh](https://ntfy.sh) (`utils/ntfy.env`; see `utils/ntfy.env.example`).
 
+**Updating datasets / figures / downloads:** see **[DATA_UPDATE.md](DATA_UPDATE.md)** (where files live and what to restart).
+
 ### AI assistant provenance
 
 An earlier version of the chat code was adapted from a prior CosMx-based assistant (COVID-Lung CosMx). The current `ai.py` has been rewritten for GutOmicsAtlas and uses a different architecture (see [AI_README.md](AI_README.md)).
